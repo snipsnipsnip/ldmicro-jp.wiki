@@ -1,9 +1,11 @@
 h3. ブランチの方針
 
-| original | "公式サイト":http://cq.cx/ladder.pl で公開されたものをなるべくそのまま保存する。
+| original | "元サイト":http://cq.cx/ladder.pl で公開されたものをなるべくそのまま保存する。
 gitの設定ファイルや行末のCRLFなどは便利なように調整する。 |
-| master | クローンして make すれば配布バイナリと同じ日本語版ができあがる状態。
-テストは全て通過すること。 |
+| master | クローンして make すれば "配布バイナリ":/snipsnipsnip/ldmicro-jp/downloads と同じ日本語版ができあがる状態。
+テストは全て通過する。
+本家からの逸脱を含む。 |
 | devel | snipsnipsnip の作業用。
 コンパイルが通るとは限らない。
 non-fastforwardな更新がされることがある。 |
+| japanese, unicode, ... | originalにmasterからcherry-pickしてfeature-specificな改造を施したもの。 |
