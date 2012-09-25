@@ -8,4 +8,4 @@ gitの設定ファイルや行末のCRLFなどは便利なように調整する�
 | devel | snipsnipsnip の作業用。
 コンパイルが通るとは限らない。
 non-fastforwardな更新がされることがある。 |
-| japanese, unicode, ... | originalに最小限cherry-pickしてfeature-specificな改造を施したもの。 |
+| patch/*** | originalに最小限cherry-pickしてfeature-specificな改造を施したもの。 |
