@@ -4,7 +4,7 @@ Welcome to the ldmicro-jp wiki!
 
 ### 使うには
 
-masterブランチを更新したらなるべくビルド済みのバイナリを[Downloads](/snipsnipsnip/ldmicro-jp/downloads)に置くようにしているので、基本的にはそれが使えます。
+[Downloads](/snipsnipsnip/ldmicro-jp/downloads)にmasterのバイナリを置いています。
 
 [ヘルプ]→[マニュアル]から各命令の説明が読めます。
 
