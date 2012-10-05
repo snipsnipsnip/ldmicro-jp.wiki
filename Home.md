@@ -2,11 +2,19 @@ Welcome to the ldmicro-jp wiki!
 
 * [[Branches]]: ブランチの方針
 
+### これ何？
+
+ラダー図でPIC/AVRのプログラムを書けるソフトです。
+コンパイルするとライターで焼けるHEXファイルがそのまま出力されます。
+LDmicro特有の仮想マシンの機械語を出力させることもできます(同梱の[ldinterpret.c](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/ldinterpret.c)が仮想マシンのサンプルです)。
+シミュレータ機能があり、外からスイッチを押したりした場合の反応が試せます。
+
 ### 使うには
 
-[Downloads](/snipsnipsnip/ldmicro-jp/downloads)にmasterのバイナリを置いています。
+[Downloads](/snipsnipsnip/ldmicro-jp/downloads)ページにmasterから作ったバイナリを置いています。
 
 [ヘルプ]→[マニュアル]から各命令の説明が読めます。
+
 
 ### ビルド手順
 
