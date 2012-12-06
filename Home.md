@@ -4,7 +4,7 @@ Welcome to the ldmicro-jp wiki!
 
 ### これ何？
 
-ラダー図でPIC/AVRのプログラムを書けるソフトです。
+[Jonathan Westhues](http://cq.cx/ladder.pl)氏の開発した、ラダー図でPIC/AVRのプログラムを書けるソフトを日本語化したものです。
 コンパイルするとライターで焼けるHEXファイルがそのまま出力されます。
 LDmicro特有の仮想マシンの機械語を出力させることもできます(同梱の[ldinterpret.c](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/ldinterpret.c)が仮想マシンのサンプルです)。
 シミュレータ機能があり、外からスイッチを押したりした場合の反応が試せます。
