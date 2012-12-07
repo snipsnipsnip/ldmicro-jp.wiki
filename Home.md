@@ -1,6 +1,7 @@
 Welcome to the ldmicro-jp wiki!
 
 * [[Branches]]: ブランチの方針
+* [[Examples]]: サンプル
 
 ### これ何？
 
