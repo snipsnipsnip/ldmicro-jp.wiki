@@ -30,3 +30,7 @@ nmake D=LDLANG_JA
 </pre>
 
 同じディレクトリに ldmicro.exe ができあがります。
+
+### ライセンス
+
+ldmicroは[GPL3](https://github.com/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。
