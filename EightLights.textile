@@ -2,6 +2,10 @@
 
 * "8lights.ld":https://raw.github.com/wiki/snipsnipsnip/ldmicro-jp/8lights.ld
 
+リアルタイムシミュレーションでswitchを入れたり切ったりすると８つのライトが順番に点灯される。
+
+実際動かすにはチャタリング対策を挟む必要がある。
+
 <pre>
    ||                                                                                     ||
    ||     Xswitch             _            [count <]             {ADD  count  :=}         ||
