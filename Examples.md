@@ -1,1 +1,1 @@
-* [[8lights]]
+* [[EightLights]]
