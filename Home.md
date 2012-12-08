@@ -6,11 +6,16 @@ Welcome to the ldmicro-jp wiki!
 ### これ何？
 
 [Jonathan Westhues](http://cq.cx/ladder.pl)氏の開発した、ラダー図でPIC/AVRのプログラムを書けるソフトを日本語化したものです。
-コンパイルするとライターで焼けるHEXファイルがそのまま出力されます。
-LDmicro特有の仮想マシンの機械語を出力させることもできます(同梱の[ldinterpret.c](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/ldinterpret.c)が仮想マシンのサンプルです)。
+
+ラダー図のエディタとコンパイラが一体化しており、コンパイルするとライターで焼けるHEXファイルがそのまま出力されます。
+
 シミュレータ機能があり、外からスイッチを押したりした場合の反応が試せます。
 
-### 使うには
+HEXのほか仮想マシンの機械語を出力させることもできます(同梱の[ldinterpret.c](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/ldinterpret.c)が仮想マシンのサンプルです)。
+
+### ダウンロード
+
+* [revision 1](/downloads/snipsnipsnip/ldmicro-jp/ldmicro-jp-v1.exe)
 
 [Downloads](/snipsnipsnip/ldmicro-jp/downloads)ページにmasterから作ったバイナリを置いています。
 
@@ -19,8 +24,7 @@ LDmicro特有の仮想マシンの機械語を出力させることもできま�
 
 ### ビルド手順
 
-LDmicro 日本語版をビルドするには、コマンドプロンプトでは以下のようにします。
-動作はMicrosoft Visual C++ 2010で確認しています。
+LDmicro 日本語版のビルドはMicrosoft Visual C++ 2010で確認しています。コマンドプロンプトで以下のようなコマンドでビルドできます。
 
 <pre>
 "%VS100COMNTOOLS%\vsvars32"
@@ -33,4 +37,4 @@ nmake D=LDLANG_JA
 
 ### ライセンス
 
-ldmicroは[GPL3](https://github.com/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。
+ldmicroは[GPL3](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。
