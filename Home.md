@@ -15,7 +15,7 @@ HEXのほか仮想マシンの機械語を出力させることもできます(�
 
 ### ダウンロード
 
-* [revision 1](/downloads/snipsnipsnip/ldmicro-jp/ldmicro-jp-v1.exe)
+* [ldmicro-jp revision 1 (based on 2.2)](/downloads/snipsnipsnip/ldmicro-jp/ldmicro-jp-v1.exe)
 
 [Downloads](/snipsnipsnip/ldmicro-jp/downloads)ページにmasterから作ったバイナリを置いています。
 
