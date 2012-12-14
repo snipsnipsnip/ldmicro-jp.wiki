@@ -38,3 +38,8 @@ nmake D=LDLANG_JA
 ### ライセンス
 
 ldmicroは[GPL3](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。
+
+### Donate with bitcoin
+
+<a href="https://blockchain.info/address/15Mcm8ogeeGmsfhN4Y4zXF3nUgyuFMs9Kz"><img alt="donate with bitcoin" src="/snipsnipsnip/ldmicro-jp/wiki/bitcoin-heart.png" width="68" height="64" align="middle"/>  15Mcm8ogeeGmsfhN4Y4zXF3nUgyuFMs9Kz</a>
+
