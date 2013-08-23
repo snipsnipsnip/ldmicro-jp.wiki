@@ -2,10 +2,11 @@ Welcome to the ldmicro-jp wiki!
 
 * [[Branches]]: ブランチの方針
 * [[Examples]]: サンプル
+* [[HelpJapanese]]: ヘルプ日本語訳
 
 ### これ何？
 
-[Jonathan Westhues](http://cq.cx/ladder.pl)氏の開発した、ラダー図でPIC/AVRのプログラムを書けるソフトを日本語化したものです。
+ldmicroは[Jonathan Westhues](http://cq.cx/ladder.pl)氏の開発した、ラダー図でPIC/AVRのプログラムを書けるソフトです。
 
 ラダー図のエディタとコンパイラが一体化しており、コンパイルするとライターで焼けるHEXファイルがそのまま出力されます。
 
@@ -21,6 +22,7 @@ HEXのほか仮想マシンの機械語を出力させることもできます(�
 
 [ヘルプ]→[マニュアル]から各命令の説明が読めます。
 
+ブラウザで読みたい方は [[HelpJapanese]] をどうぞ。
 
 ### ビルド手順
 
@@ -42,4 +44,3 @@ ldmicroは[GPL3](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です
 ### Donate with bitcoin
 
 <a href="https://blockchain.info/address/15Mcm8ogeeGmsfhN4Y4zXF3nUgyuFMs9Kz"><img alt="donate with bitcoin" src="/snipsnipsnip/ldmicro-jp/wiki/bitcoin-heart.png" width="68" height="64" align="middle"/>  15Mcm8ogeeGmsfhN4Y4zXF3nUgyuFMs9Kz</a>
-
