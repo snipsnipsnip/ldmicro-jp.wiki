@@ -42,7 +42,9 @@
 	- [バグ](HelpJapanese#バグ)
 	- [Thanks to](HelpJapanese#thanks-to)
 	- [COPYING, AND DISCLAIMER](HelpJapanese#copying-and-disclaimer)
+
 *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
 # 概要
 
 LDmicroはラダー図からPIC16やAtmel AVRのネイティブコードを生成するツールです。
