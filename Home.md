@@ -16,13 +16,11 @@ HEXのほか仮想マシンの機械語を出力させることもできます(�
 
 ### ダウンロード
 
-* [ldmicro-jp revision 1 (based on 2.2)](/downloads/snipsnipsnip/ldmicro-jp/ldmicro-jp-v1.exe)
+* [ldmicro-jp revision 1 (based on 2.2)](https://github.com/snipsnipsnip/ldmicro-jp/releases/download/release-2.2-japanese-v1/ldmicro-jp-r1.exe)
 
-[Downloads](/snipsnipsnip/ldmicro-jp/downloads)ページにmasterから作ったバイナリを置いています。
+[Releases](https://github.com/snipsnipsnip/ldmicro-jp/releases)ページにmasterから作ったバイナリを置いています。
 
-[ヘルプ]→[マニュアル]から各命令の説明が読めます。
-
-ブラウザで読みたい方は [[HelpJapanese]] をどうぞ。
+メニューの[ヘルプ]→[マニュアル]から各命令の説明が読めます。ブラウザで読みたい方は [[HelpJapanese]] をどうぞ。
 
 ### ビルド手順
 
@@ -39,7 +37,7 @@ nmake D=LDLANG_JA
 
 ### ライセンス
 
-ldmicroは[GPL3](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。
+ldmicroは[GPL3](/snipsnipsnip/ldmicro-jp/blob/master/ldmicro/COPYING.txt)です。フォーク上等、パッチ歓迎。
 
 ### Donate with bitcoin
 
